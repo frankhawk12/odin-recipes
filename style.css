@@ -1,12 +1,14 @@
 * {
     background-color: grey;
     font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
 }
 
-ul {
+.indexUL {
     display: table;
     margin: 0 auto;
+}
+.indexHead {
+    text-align: center;
 }
 .button {
     background-image: none;
